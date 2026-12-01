@@ -6,7 +6,7 @@ title: "Formalize Erdos-Hajnal Conjecture in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-hajnal-conjecture/#step-pm-113-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Erdos-H
 ### Unlocks
 
 - [[programs/erdos-hajnal-conjecture/pm-113-frontier|Map barriers, subcases & attack frontier for Erdos-Hajnal Conjecture]]
+- [[programs/erdos-hajnal-conjecture/frt_8535342bb637|Push the frontier: Erdos-Hajnal Conjecture]]
 
 <!-- agihome:end -->
 

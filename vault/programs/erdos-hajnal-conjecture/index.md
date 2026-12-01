@@ -27,6 +27,8 @@ Prove that for every fixed finite graph H there is a constant c_H>0 such that ev
 
 - [[programs/erdos-hajnal-conjecture/pm-113-formalize|Formalize Erdos-Hajnal Conjecture in Lean 4]] `verified` · w20
 - [[programs/erdos-hajnal-conjecture/pm-113-frontier|Map barriers, subcases & attack frontier for Erdos-Hajnal Conjecture]] `verified` · w30
+- [[programs/erdos-hajnal-conjecture/frt_8535342bb637|Push the frontier: Erdos-Hajnal Conjecture]] `verified` · w60
+- [[programs/erdos-hajnal-conjecture/task_e37e9eb10f3fdc52|Propagate the square-root homogeneous bound through perfect skeletons]] `verified` · w10
 
 <!-- agihome:end -->
 
